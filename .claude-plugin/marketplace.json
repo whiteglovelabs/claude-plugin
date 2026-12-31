@@ -1,0 +1,7 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "whiteglovelabs",
+  "description": "The plugin by which Claude Code works for your organization in the products of White Glove Labs.",
+  "owner": { "name": "White Glove Labs AI Ltd." },
+  "plugins": [{ "name": "whiteglove", "source": "./", "description": "Your organization's work, knowledge and files, through one door." }]
+}

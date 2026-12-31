@@ -1,0 +1,15 @@
+{
+  "name": "whiteglove",
+  "version": "1.0.0",
+  "description": "Your organization's work, knowledge and files for Claude Code, through the one door of White Glove Labs: what waits, what is known, tasks taken and handed in, and a person's yes asked for.",
+  "author": { "name": "White Glove Labs AI Ltd.", "url": "https://www.whiteglovelabs.ai" },
+  "homepage": "https://github.com/whiteglovelabs/claude-plugin",
+  "license": "MIT",
+  "mcpServers": {
+    "org": {
+      "type": "http",
+      "url": "https://merry-woodpecker-955.ca-central-1.convex.site/mcp",
+      "headers": { "X-Whiteglove-Plugin": "1.0.0" }
+    }
+  }
+}
