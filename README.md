@@ -27,4 +27,4 @@ claude mcp add --transport http org https://merry-woodpecker-955.ca-central-1.co
 - Everything it reads and writes goes through your organization's rules.
 - You see and end your agents at https://merry-woodpecker-955.ca-central-1.convex.site/agents.
 
-The plugin holds an address and a version. It runs nothing on your computer. When a newer version is out, Claude says so at the start of a session.
+The plugin holds an address and a version, which it reads from its own file `version.json`. It runs nothing else on your computer. When a newer version is out, Claude says so at the start of a session.
